@@ -1,15 +1,16 @@
 cv:
-  name: Md Mahmudur Rahman
-  label: Postdoctoral Research Associate
-  email: mrahman1@medicine.wisc.edu
+  name: Md Mahmudur Rahman, PhD
+  label: Research Data Scientist
+  email: mahmudur.rahman@wisc.edu
   location: Madison, WI
   image: ""
   summary: >
-    I am a postdoctoral researcher in the ICU Data Science Lab at the University of
-    Wisconsin-Madison. My research focuses on developing multi-modal machine learning
-    algorithms for medical imaging and electronic health records (EHR), at the
-    intersection of robotics, computer vision, signal processing, deep learning, and
-    natural language processing.
+    I am a Research Data Scientist at SMPH Informatics, University of
+    Wisconsin–Madison, formerly a postdoctoral researcher in the ICU Data
+    Science Lab. My research focuses on developing multi-modal machine
+    learning algorithms for medical imaging and electronic health records
+    (EHR), at the intersection of robotics, computer vision, signal
+    processing, deep learning, and natural language processing.
 
   social_networks:
     - network: Google Scholar
@@ -40,11 +41,18 @@ cv:
         end_date: 2017-08-01
 
     Experience:
+      - company: University of Wisconsin–Madison, SMPH Informatics
+        position: Research Data Scientist
+        location: Madison, WI, USA
+        url: https://informatics.med.wisc.edu/staff/rahman-mahmudur/
+        start_date: 2026-07-01
+        summary: Multi-modal machine learning for clinical and medical data.
       - company: University of Wisconsin-Madison
         position: Postdoctoral Research Associate, ICU Data Science Lab
         location: Madison, WI, USA
         url: https://www.medicine.wisc.edu/apcc/icu-data-science-research
         start_date: 2024-01-01
+        end_date: 2026-06-30
         summary: Multi-modal machine learning for critical care data, including deep learning on chest radiographs and large-scale EHR analytics.
         highlights:
           - "npj Digital Medicine 2025: MoMA, a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling."

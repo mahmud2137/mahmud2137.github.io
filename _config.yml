@@ -5,11 +5,11 @@
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Mahmudur
 middle_name:
-last_name: Rahman
+last_name: "Rahman, PhD"
 contact_note: >
-  Best to reach me at mrahman1@medicine.wisc.edu.
+  Best to reach me at mahmudur.rahman@wisc.edu.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Md Mahmudur Rahman is a postdoctoral researcher in the ICU Data Science Lab, University of Wisconsin-Madison.
+  Mahmudur Rahman, PhD is a Research Data Scientist at SMPH Informatics, University of Wisconsin–Madison.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with the <a href="https://github.com/al-folio/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -242,7 +242,7 @@ exclude:
   - vendor
 keep_files:
   - .nojekyll
-  # CNAME: re-add here (and restore the CNAME file) when mrahman.us DNS cuts over
+  # custom domain cut-over: restore the domain file in the repo root and re-list it here (see PLAN.md)
 
 # Use al_folio_core as the theme runtime; local files can still override theme files.
 theme: al_folio_core
