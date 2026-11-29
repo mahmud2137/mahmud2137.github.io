@@ -70,7 +70,7 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          # Use the runner's default Ruby; the pinned 3.3.5 is unavailable on ubuntu-latest (2026 runners)
           bundler-cache: true
       - name: Setup Python 🐍
         uses: actions/setup-python@v7
