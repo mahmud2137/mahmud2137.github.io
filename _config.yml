@@ -241,8 +241,8 @@ exclude:
   - migrations/
   - vendor
 keep_files:
-  - CNAME
   - .nojekyll
+  # CNAME: re-add here (and restore the CNAME file) when mrahman.us DNS cuts over
 
 # Use al_folio_core as the theme runtime; local files can still override theme files.
 theme: al_folio_core
