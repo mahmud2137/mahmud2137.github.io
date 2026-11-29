@@ -2,33 +2,32 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href="https://www.medicine.wisc.edu/apcc/icu-data-science-research">ICU Data Science Lab</a>, Department of Medicine, University of Wisconsin-Madison
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+    <p>Madison, WI, USA</p>
+    <p><a href="mailto:mrahman1@medicine.wisc.edu">mrahman1@medicine.wisc.edu</a></p>
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  limit: 8
+  scrollable: false
+
+selected_papers:
+  enabled: true
+
+social: true
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a postdoctoral researcher at the [ICU Data Science Lab](https://www.medicine.wisc.edu/apcc/icu-data-science-research) of the University of Wisconsin-Madison. My research focuses on developing multi-modal computer vision algorithms for medical imaging and Electronic Health Records (EHR). My research interest lies at the intersection of robotics, computer vision, signal processing, deep learning, and natural language processing (NLP).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I received my PhD from the [Cognitive Ubiquitous Computing and Systems (CUBICS) lab](https://faculty.uml.edu/~alam/people.html), Department of Computer Science, University of Massachusetts Lowell, where my research focused on designing and developing high-fidelity mobile robot sensing technologies with domain adaptation. I also worked on medical imaging and healthcare data. I received my B.S. in Electrical and Electronics Engineering from the Bangladesh University of Engineering and Technology (BUET) in 2017. I worked at [Hiperdyne Corporation](https://hiperdyne.com) in Tokyo, Japan from 2018 to 2019 as a Machine Learning Engineer.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+In my leisure time I love to travel, hike, mountain bike, ski, and enjoy other outdoor activities.

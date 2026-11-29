@@ -1,189 +1,175 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Md Mahmudur Rahman
+  label: Postdoctoral Research Associate
+  email: mrahman1@medicine.wisc.edu
+  location: Madison, WI
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: >
+    I am a postdoctoral researcher in the ICU Data Science Lab at the University of
+    Wisconsin-Madison. My research focuses on developing multi-modal machine learning
+    algorithms for medical imaging and electronic health records (EHR), at the
+    intersection of robotics, computer vision, signal processing, deep learning, and
+    natural language processing.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
+    - network: Google Scholar
+      username: byfHi5UAAAAJ
     - network: GitHub
-      username: example
+      username: mahmud2137
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: mahmudurrahman2137
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
+      - institution: University of Massachusetts Lowell
+        location: Lowell, MA, USA
+        url: https://www.uml.edu/
+        area: Computer Science
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        start_date: 2019-08-01
+        end_date: 2023-11-01
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+          - "Dissertation: 'Toward Developing Multi-modal Deep Simultaneous Learning: Theory and Applications' (defended November 2023)."
+          - "Cognitive Ubiquitous Computing and Systems (CUBICS) Lab, Department of Computer Science; advisor: Prof. Mohammad Arif Ul Alam."
+      - institution: Bangladesh University of Engineering and Technology
+        location: Dhaka, Bangladesh
+        url: https://buet.ac.bd/
+        area: Electrical and Electronic Engineering
+        studyType: B.Sc.
+        start_date: 2013-08-01
+        end_date: 2017-08-01
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: University of Wisconsin-Madison
+        position: Postdoctoral Research Associate, ICU Data Science Lab
+        location: Madison, WI, USA
+        url: https://www.medicine.wisc.edu/apcc/icu-data-science-research
+        start_date: 2024-01-01
+        summary: Multi-modal machine learning for critical care data, including deep learning on chest radiographs and large-scale EHR analytics.
         highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+          - "npj Digital Medicine 2025: MoMA, a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling."
+          - "JMIR AI 2025: comparison of deep learning approaches using chest radiographs for predicting clinical deterioration (first author)."
+          - "AMIA 2024: detection of short-form video addiction with wearable sensors via temporally-coherent domain adaptation."
+      - company: University of Massachusetts Lowell
+        position: Machine Learning Research Assistant, CUBICS Lab
+        location: Lowell, MA, USA
+        start_date: 2019-08-01
+        end_date: 2023-11-01
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+          - "Co-developed a smart community-wide water quality management system (Python, ArcGIS, GNN) supporting a $2.5M NSF research grant."
+          - "Used causal inference on a 7M-patient electronic health record to discover antidepressant effects on COVID-19 outcomes."
+          - "Developed a human activity recognition and tracking system with 3D LiDAR and radar point clouds (91% accuracy) in collaboration with IBM Watson Research and UC San Diego."
+          - "Developed a mobile robot vision system with LiDAR and radar sensors for surface detection (95% accuracy) in collaboration with UMass Amherst."
+          - "Mentored 3 PhD students and 5 master's students in the CUBICS lab."
+      - company: Hiperdyne Corporation
+        position: Machine Learning Engineer
+        location: Tokyo, Japan
+        url: https://hiperdyne.com
+        start_date: 2018-02-01
+        end_date: 2019-08-01
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+          - "Built continuous-time car volume prediction and spatiotemporal traffic jam prediction models (convolutional LSTM) on 10 years of traffic counter data for a 150-mile highway; reduced travel time by 10%."
+          - "Identified and classified foaming faults in an LNG plant and built a pressure prediction model from 15 years of plant process data; improved plant efficiency by 15%."
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: "MoMA: a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+          - Jifan Gao
+          - Md Mahmudur Rahman
+          - John R. Caskey
+          - Madeline Oguss
+          - Anoop Mayampurath
+          - Anne Stey
+          - Randall Brown
+          - Matthew M. Churpek
+        publisher: npj Digital Medicine
+        releaseDate: 2025-12-09
+        url: https://doi.org/10.1038/s41746-025-02219-4
+      - title: "Comparison of Deep Learning Approaches Using Chest Radiographs for Predicting Clinical Deterioration: Retrospective Observational Study"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+          - Md Mahmudur Rahman
+          - Jifan Gao
+          - Kenneth A. Carey
+          - Daniel P. Edelson
+          - Alireza Afshar
+          - Jonathan W. Garrett
+          - Guoyan Chen
+          - Masoud Afshar
+          - Matthew M. Churpek
+        publisher: JMIR AI
+        releaseDate: 2025-04-10
+        url: https://ai.jmir.org/2025/1/e67144/
+      - title: "Detection of Short-Form Video Addiction with Wearable Sensors Via Temporally-Coherent Domain Adaptation"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+          - Md Mahmudur Rahman
+          - Atqiya Munawara Mahi
+          - Sharmin Sultana
+          - Mohammad Arif Ul Alam
+        publisher: AMIA Annual Symposium Proceedings
+        releaseDate: 2024-05-22
+        url: https://pmc.ncbi.nlm.nih.gov/PMC12099411/
+      - title: "Effects of Antidepressants on COVID Outcome: A Retrospective Study on Large Scale Electronic Health Record Data"
+        authors:
+          - Md Mahmudur Rahman
+          - Atqiya Munawara Mahi
+          - Ron D. Melamed
+          - Mohammad Arif Ul Alam
+        publisher: Interactive Journal of Medical Research
+        releaseDate: 2023-03-01
+        url: https://www.i-jmr.org/2023/1/e39455
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: "COVID-19 Detection with Blood Spectroscopy"
+        summary: Identifying the presence of the COVID-19 virus using laser-induced breakdown spectroscopy (LIBS) analysis of human blood plasma.
+        start_date: 2020-01-01
+        end_date: 2026-01-01
+      - name: "Causal Effects of Antidepressants on COVID-19 Outcomes"
+        summary: Mining a large dataset of COVID-19 positive patients to discover the causal effects of common antidepressants on COVID-19 outcome, with the goal of guiding preventive care and proposing drug re-purposing.
+        start_date: 2020-01-01
+        end_date: 2023-12-01
+      - name: "Knowledge Transfer across Imaging Modalities"
+        summary: A simultaneously learned auto-encoder domain adaptation (SAEDA) transfer learning technique to empower noisy sensing with advanced sensor suite capabilities for high-fidelity mobile robot vision.
+        url: https://arxiv.org/abs/2105.05010
+        start_date: 2021-01-01
+        end_date: 2022-12-01
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Skills:
+      - name: Machine Learning
+        level: Expert
+        keywords: "Deep Learning, Domain Adaptation, Transfer Learning, Multimodal Learning, Causal Inference, Time Series Modelling, LLM Agents"
+      - name: Programming
+        level: Expert
+        keywords: "Python, PyTorch, C++, MATLAB, SQL"
+      - name: Domains
+        level: Advanced
+        keywords: "Medical Imaging, EHR Analytics, Wearables, Spectroscopy, Mobile Robotics"
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Languages:
+      - name: English
+        summary: "Fluent"
+      - name: Bengali
+        summary: "Native speaker"
+
+    Interests:
+      - name: Research
+        icon: fa-solid fa-tag
+        keywords: "Deep Learning, Computer Vision, Natural Language Processing, Wearable Computing, Knowledge Discovery in Healthcare Data, Causal Inference, Reinforcement Learning"
+
+    Awards:
+      - title: "Regional Finalist, HULT Prize 2016"
+        date: 2016-03-01
+        summary: "Led a 4-member social start-up 'Little Wins' in the regional semifinals of the HULT Prize; an algae-based biofuel social business to create jobs in crowded urban spaces."
+
+    Volunteer:
+      - company: "Badhan, Titumir Hall Unit, BUET"
+        position: General Secretary
+        location: Dhaka, Bangladesh
+        start_date: 2016-01-01
+        end_date: 2016-12-01
+        summary: Organized blood donation activities for the voluntary blood-donating organization Badhan.
+      - company: "Education Olympiad, Kalia, Norail"
+        position: Organizer
+        location: Bangladesh
+        start_date: 2016-08-01
+        end_date: 2016-08-01
+        summary: Organized an education olympiad in a remote area of Bangladesh to encourage school students to take up science and mathematics.
